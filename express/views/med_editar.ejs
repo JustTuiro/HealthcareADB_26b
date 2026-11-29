@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Editar Registros</title>
+    <link rel='icon' href='/imagenes/logo.png' type='image/png'>
+    <link rel='stylesheet' href='/main.css'>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+</head>
+<body>
+    
+
+     <form action="/editar" method="post">
+
+        <input type="hidden" name="id" value="<%= med.id %>"><!--Agregar variable oculta-->
+
+        <table align=center border=1 width=240 >
+
+            <tr>
+                <th colspan=2 align=center>Editar Registro</th>
+            </tr>
+
+            <tr>
+                <td>Nombre</td>
+                <td><input type="text" name="nombre" id="nombre" value="<%=med.nombre %>"></td>
+            </tr>
+
+            <tr>
+                <td>Proveedor</td>
+                <td><input type="text" name="proveedor" value="<%=med.proveedor %>"></td>
+            </tr>
+
+            <tr>
+                <td>Precio</td>
+                <td><input type="number" name="precio" value="<%=med.precio %>"></td>
+            </tr>
+
+            <tr>
+                <td>Lote</td>
+                <td><input type="text" name="lote" value="<%=med.lote %>"></td>
+            </tr>
+
+            <tr>
+                <td>Cantidad</td>
+                <td><input type="number" name="cantidad" value="<%=med.cantidad %>"></td>
+            </tr>
+
+            <tr>
+                <td>Clasificacion</td>
+                <td><input type="text" name="clasificacion" value="<%=med.clasificacion %>"></td>
+            </tr>
+
+            <tr>
+                <td>Fecha de Caducidad</td>
+                <td><input type="date" name="feccad" value="<%=med.feccad %>"></td>
+            </tr>
+
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Guardar cambios">
+                    <input type="reset" value="Restablecer">
+                    <a href="/">Gestor</a>
+                </td>
+            </tr>
+        </table>
+
+     </form>
+    
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</html>

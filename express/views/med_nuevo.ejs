@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang=es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Agregar Productos</title>
+    <link rel='icon' href='/imagenes/logo.png' type='image/png'>
+    <link rel='stylesheet' href='/main.css'>
+</head>
+<body>
+    
+
+     <form action="/med_nuevo" method="post">
+
+        <table align=center border=1 width=200 >
+
+            <tr>
+                <th colspan=2 align=center>Nuevo registro</th>
+            </tr>
+
+            <tr>
+                <td>Nombre</td>
+                <td><input type="text" name="nombre" id="nombre"></td>
+            </tr>
+
+            <tr>
+                <td>Proveedor</td>
+                <td><input type="text" name="proveedor" id="proveedor"></td>
+            </tr>
+
+            <tr>
+                <td>Precio</td>
+                <td><input type="number" name="precio"></td>
+            </tr>
+
+            <tr>
+                <td>Lote</td>
+                <td><input type="text" name="lote" id="lote"></td>
+            </tr>
+
+            <tr>
+                <td>Cantidad</td>
+                <td><input type="number" name="cantidad"></td>
+            </tr>
+
+            <tr>
+                <td>Clasificacion</td>
+                <td><input type="text" name="clasificacion" id="clasificacion"></td>
+            </tr>
+
+            <tr>
+                <td>Fecha de Caducidad</td>
+                <td><input type="date" name="feccad" id="feccad"></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center"><input type="submit" value="Agregar"><a href="/">Gestor</a></td>
+                
+            </tr>
+        </table>
+
+     </form>
+    
+</body>
+</html>

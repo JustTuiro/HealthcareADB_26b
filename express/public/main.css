@@ -1,0 +1,7 @@
+/* Estilos personalizados de HealthCenter.
+   Bootstrap se carga después de este archivo: usa mayor especificidad
+   (por ejemplo, ".card .titulo") si necesitas sobrescribir sus reglas. */
+
+body {
+    min-height: 100vh;
+}
